@@ -1,0 +1,13 @@
+# Q Movie Hub Bot — Python dependencies
+# Install:  pip install -r requirements.txt
+# Python:   3.9 or newer
+
+# Core async Telegram framework
+aiogram==3.7.0
+
+# Async HTTP client/server — used by aiogram internally AND
+# for the dummy web server that satisfies Render/Koyeb health checks
+aiohttp==3.9.5
+
+# .env file loader — only used locally (production uses real env vars)
+python-dotenv==1.0.1
